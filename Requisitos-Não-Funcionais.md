@@ -21,7 +21,7 @@ Na usabilidade, deve ser verificado se o sistema é fácil de ser entendido, apr
 [Facilidade de entendimento dos conceitos utilizados no produto do software. Descreva o requisito.]
 
 ### 2.4 Fatores Humanos Estéticos 
-[Capacidade do produto de software ser atrativo para os usuários. Aqui devem estar citados os padrões de interface definidos pelo BNB. Descreva o requisito.]
+[Capacidade do produto de software ser atrativo para os usuários. Aqui devem estar citados os padrões de interface definidos. Descreva o requisito.]
 
 ## 3. Confiabilidade 
 
@@ -99,21 +99,21 @@ Descreva o Requisito.] 
 
 
 ### 6.1 Identificação e Autenticação
-[Mecanismos para garantia da identidade, autenticidade e autorização de acesso do usuário, por exemplo o ISKEY [1]. Descreva o requisito.]
+[Mecanismos para garantia da identidade, autenticidade e autorização de acesso do usuário. Descreva o requisito.]
 
 ### 6.2 Controle de acesso
 [Mecanismos que permitem ou negam o acesso a um objeto (propriedade, função, aplicativo, etc.) apenas para entidades (usuários, aplicativo, etc.) autorizadas segundo seus privilégios.
 
-Métodos que garantam o sigilo das informações, de acordo com nível de criticidade que detenham e com os privilégios da entidade [1]. Descreva o requisito.]
+Métodos que garantam o sigilo das informações, de acordo com nível de criticidade que detenham e com os privilégios da entidade. Descreva o requisito.]
 
 ### 6.3 Integridade de dados
-[Mecanismos para garantia de que informações serão alteradas por entidade autorizada. Por exemplo, devem estar descritas as regras de validações dos dados [1]. Descreva o requisito.]
+[Mecanismos para garantia de que informações serão alteradas por entidade autorizada. Por exemplo, devem estar descritas as regras de validações dos dados. Descreva o requisito.]
 
 ### 6.4 Gerenciamento de exceções
-[Mecanismos para gerenciamento das exceções [1]. Descreva o requisito.]
+[Mecanismos para gerenciamento das exceções. Descreva o requisito.]
 
 ### 6.5 Controle de sessão
-[Devem estar especificados que ao estabelecer uma sessão, dados como data, hora, tipo e local devem ser apresentados [1]. Descreva o requisito.]
+[Devem estar especificados que ao estabelecer uma sessão, dados como data, hora, tipo e local devem ser apresentados. Descreva o requisito.]
 
 ### 6.6 Canais de comunicação
 [Mecanismos que garantam a segurança da comunicação e interface entre o aplicativo, suas partes (componentes) e demais entidades.
@@ -122,26 +122,22 @@ A identificação de ambas as partes é importante para garantir a autenticidade
 
 Quando os dados trafegam de forma remota, como Internet, intranet, linha discada, etc, é imprescindível dispor de meios para garantir confidencialidade e integridade dos dados trafegados.
 
-Informações como a proteção dos dados trafegados entre produtos/usuários remotos [1]. Descreva o requisito.]
+Informações como a proteção dos dados trafegados entre produtos/usuários remotos. Descreva o requisito.]
 
 ### 6.7 Auditoria
 [A autenticação identifica quem acessa o sistema, a autorização determina o que uma entidade autenticada pode fazer, e a auditoria diz o que a entidade fez.
 
-Informações que garantam a integridade e confidencialidade do acesso às trilhas de auditoria [1]. Descreva o requisito.
-
-Informe os Requisitos Funcionais que são passíveis (aqueles que o Usuário Gestor entenda pertinente ser registrado em trilha) de registro em trilhas de auditoria observando minimamente os eventos previstos no Manual de Procedimentos de Segurança, 3028-MANUAL DE PROCEDIMENTOS-SEGURANÇA CORPORATIVA [2]
-
-]
+Informações que garantam a integridade e confidencialidade do acesso às trilhas de auditoria. Descreva o requisito.]
 
 
 
 ### 6.8 Gerência de Configuração
 [Mecanismos que garantem a segurança com relação às mudanças nos artefatos e ou arquivos fontes. 
 
-Descrever forma de controle de versão. Descrever possíveis vulnerabilidades ao se incluir novas funcionalidades. Descreva o requisito.[1]]
+Descrever forma de controle de versão. Descrever possíveis vulnerabilidades ao se incluir novas funcionalidades. Descreva o requisito.]
 
 ### 6.9 Uso do correio eletrônico pelo aplicativo
-[Justificar a possível utilização do uso do correio eletrônico pelo aplicativo [1]. Descreva o requisito.]
+[Justificar a possível utilização do uso do correio eletrônico pelo aplicativo. Descreva o requisito.]
 
 ### 6.10 Outros 
 [Descreva o requisito e justifique seu uso.]
@@ -164,7 +160,6 @@ Descrever forma de controle de versão. Descrever possíveis vulnerabilidades ao
 ### 10.1 Interfaces do Usuário
 [Descreva restrições específicas de interação visual pelo usuário a ser considerado. Ex: usuário com deficiência visual, interação por dispositivos etc.].
 
-[Nesta seção devem ser referenciados somente os padrões visuais diferentes do padrão visual do BNB e necessários ao contexto do projeto ].
 
 ### 10.2 Interfaces de Hardware
 [Descreva as interfaces de hardware que devem ser suportadas pelo software: estrutura lógica, endereços físicos, comportamento esperado, etc.]
