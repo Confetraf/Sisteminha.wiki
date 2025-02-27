@@ -1,0 +1,1 @@
+RBAC - Role-Based Access Control [Definição Wikipédia](https://en.wikipedia.org/wiki/Role-based_access_control)
