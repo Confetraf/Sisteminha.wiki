@@ -1,12 +1,12 @@
 # Especificação Suplementar
 
-## 1. Introdução
-### 1.1 Finalidade
+## 1. Introdução
+### 1. 1. Finalidade
 O objetivo deste documento é capturar e organizar todos os requisitos não-funcionais, que envolvem o projeto. Os requisitos não-funcionais capturam os requisitos de sistema que não são obtidos na especificação de casos de uso.
 
-### 1.2 Referências
+### 1.2. Referências
 
-#### 1.2.1 
+#### 1.2.1. 
 
 ## 2. Usabilidade
 
