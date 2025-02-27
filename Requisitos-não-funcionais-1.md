@@ -20,92 +20,91 @@ O objetivo deste documento é capturar e organizar todos os requisitos
 ## 2.3 Inteligibilidade
 
 
-2.4 Fatores Humanos Estéticos 
+## 2.4 Fatores Humanos Estéticos 
 
 
-3. Confiabilidade 
+## 3. Confiabilidade 
 
 
-3.1 Maturidade
+### 3.1 Maturidade
 
 
-3.2 Tolerância a Falhas
+### 3.2 Tolerância a Falhas
 
-3.3 Recuperabilidade
+### 3.3 Recuperabilidade
 
-3.4 Políticas de Backup
+### 3.4 Políticas de Backup
 
-3.5 Políticas de Expurgo
+### 3.5 Políticas de Expurgo
 
-3.6 Monitoração e Gerenciamento 
-3.7 Disponibilidade (Janela de Negócio)
+### 3.6 Monitoração e Gerenciamento 
 
-4. Desempenho
+### 3.7 Disponibilidade (Janela de Negócio)
 
-4.1 Tempo de Resposta
+## 4. Desempenho
 
-4.2 Eficiência
+### 4.1 Tempo de Resposta
 
-4.3 Capacidade
+### 4.2 Eficiência
 
-5. Suportabilidade
-5.1 Testabilidade
+### 4.3 Capacidade
 
-5.2 Manutenibilidade
+## 5. Suportabilidade
 
-5.3 Extensibilidade
+### 5.1 Testabilidade
 
-5.4 Adaptabilidade
+### 5.2 Manutenibilidade
 
-5.5 Compatibilidade
+### 5.3 Extensibilidade
 
-5.6 Configurabilidade
+### 5.4 Adaptabilidade
 
-5.7 Instabilidade
+### 5.5 Compatibilidade
 
-5.8 Localizabilidade
+### 5.6 Configurabilidade
 
-5.9 Padrão de Codificação
+### 5.7 Instabilidade
 
-6. Segurança
+### 5.8 Localizabilidade
 
-6.1 Identificação e Autenticação
+### 5.9 Padrão de Codificação
 
-6.2 Controle de acesso
+## 6. Segurança
 
-6.3 Integridade de dados
+### 6.1 Identificação e Autenticação
 
-6.4 Gerenciamento de exceções
+### 6.2 Controle de acesso
 
+### 6.3 Integridade de dados
 
-6.5 Controle de sessão
+### 6.4 Gerenciamento de exceções
 
-6.6 Canais de comunicação
+### 6.5 Controle de sessão
 
-6.7 Auditoria
+### 6.6 Canais de comunicação
 
+### 6.7 Auditoria
 
+### 6.8 Gerência de Configuração
 
-6.8 Gerência de Configuração
+### 6.9 Uso do correio eletrônico pelo aplicativo
 
-6.9 Uso do correio eletrônico pelo aplicativo
+### 6.10 Outros 
 
-6.10 Outros 
+## 7. Restrições de Design
 
-7. Restrições de Design
+## 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário
 
-8. Requisitos de Sistema de Ajuda e de Documentação de Usuário
+## 9. Componentes Adquiridos
 
-9. Componentes Adquiridos
+## 10. Interfaces
 
-10. Interfaces
+### 10.1 Interfaces do Usuário
 
-10.1 Interfaces do Usuário
+### 10.2 Interfaces de Hardware
 
-10.2 Interfaces de Hardware
+### 10.3 Interfaces de Software
 
-10.3 Interfaces de Software
+### 10.4 Interfaces de Comunicação
 
-10.4 Interfaces de Comunicação
-
- Anexos
+# Anexos
