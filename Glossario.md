@@ -1,1 +1,83 @@
-RBAC - Role-Based Access Control [Definição Wikipédia](https://en.wikipedia.org/wiki/Role-based_access_control)
+# Glossário do Sisteminha
+
+- A
+  - Item A1
+  - Item A2
+- B
+  - Item B1
+  - Item B2
+- C
+  - Item C1
+  - Item C2
+- D
+  - Item D1
+  - Item D2
+- E
+  - Item E1
+  - Item E2
+- F
+  - Item F1
+  - Item F2
+- G
+  - Item G1
+  - Item G2
+- H
+  - Item H1
+  - Item H2
+- I
+  - Item I1
+  - Item I2
+- J
+  - Item J1
+  - Item J2
+- K
+  - Item K1
+  - Item K2
+- L
+  - Item L1
+  - Item L2
+- M
+  - Item M1
+  - Item M2
+- N
+  - Item N1
+  - Item N2
+- O
+  - Item O1
+  - Item O2
+- P
+  - Item P1
+  - Item P2
+- Q
+  - Item Q1
+  - Item Q2
+- R
+  - RBAC - Role-Based Access Control [Definição Wikipédia](https://en.wikipedia.org/wiki/Role-based_access_control)
+  - Item R2
+- S
+  - Item S1
+  - Item S2
+- T
+  - Item T1
+  - Item T2
+- U
+  - Item U1
+  - Item U2
+- V
+  - Item V1
+  - Item V2
+- W
+  - Item W1
+  - Item W2
+- X
+  - Item X1
+  - Item X2
+- Y
+  - Item Y1
+  - Item Y2
+- Z
+  - Item Z1
+  - Item Z2
+
+
+
