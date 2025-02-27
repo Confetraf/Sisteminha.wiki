@@ -48,36 +48,21 @@ As permissões de acesso às funcionalidades do sistema serão distribuídas seg
 - Usuários não administradores
   - Cooperados
     - Membros de cooperativa autorizada pela Confetraf que não tenham perfil de direção;
-### 6.2 Controle de acesso
-### 6.3 Integridade de dados
-### 6.4 Gerenciamento de exceções
-### 6.5 Controle de sessão
-### 6.6 Canais de comunicação
-### 6.7 Auditoria
-### 6.8 Gerência de Configuração
-### 6.9 Uso do correio eletrônico pelo aplicativo
-### 6.10 Outros 
+##   6.2 Controle de acesso
+##   6.3 Integridade de dados
+##   6.4 Gerenciamento de exceções
+##   6.5 Controle de sessão
+##   6.6 Canais de comunicação
+##   6.7 Auditoria
+##   6.8 Gerência de Configuração
+##   6.9 Uso do correio eletrônico pelo aplicativo
+##   6.10 Outros 
 # 7. Restrições de Design
 # 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário
 # 9. Componentes Adquiridos
 # 10. Interfaces
-### 10.1 Interfaces do Usuário
-### 10.2 Interfaces de Hardware
-### 10.3 Interfaces de Software
-### 10.4 Interfaces de Comunicação
+##   10.1 Interfaces do Usuário
+##   10.2 Interfaces de Hardware
+##   10.3 Interfaces de Software
+##   10.4 Interfaces de Comunicação
 # Anexos
-
-
-
-1. Nível 1
-   1. Nível 2
-      1. Nível 3
-         1. Nível 4
-            1. Nível 5
-               1. Nível 6
-               2. Outro item no nível 6
-            2. Outro item no nível 5
-         2. Outro item no nível 4
-      2. Outro item no nível 3
-   2. Outro item no nível 2
-2. Outro item no nível 1
