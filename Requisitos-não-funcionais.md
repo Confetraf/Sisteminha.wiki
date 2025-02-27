@@ -42,9 +42,9 @@ As permissões de acesso às funcionalidades do sistema serão distribuídas seg
     - Administradores de negócio
       - Membros da Confetraf e\ou de entidade autorizada pela Confetraf que poderão ter acesso administrador e moderador dentro das funcionalidades. Não terão acesso a funcionalidades que dizem respeito à configuração ou tarefas técnicas de TI;
     - Administradores TI
-*** Membros da Confetraf e\ou funcionários de empresas terceirizadas ou prestadoras de serviço com acesso à funcionalidades que dizem respeito à configuração ou tarefas técnicas de TI;
+      - Membros da Confetraf e\ou funcionários de empresas terceirizadas ou prestadoras de serviço com acesso à funcionalidades que dizem respeito à configuração ou tarefas técnicas de TI;
     - Administradores cooperativa
-*** Membros diretores ou similares de cooperativa autorizada pela Confetraf que poderão ter acesso administrador e moderador dentro das funcionalidades, restritos a membros e assuntos da cooperativa;
+      - Membros diretores ou similares de cooperativa autorizada pela Confetraf que poderão ter acesso administrador e moderador dentro das funcionalidades, restritos a membros e assuntos da cooperativa;
 - Usuários não administradores
   - Cooperados
     - Membros de cooperativa autorizada pela Confetraf que não tenham perfil de direção;
