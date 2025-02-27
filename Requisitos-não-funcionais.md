@@ -71,20 +71,29 @@ O objetivo deste documento é capturar e organizar todos os requisitos
 
 ## 6. Segurança
 
+- Nível 1
+  - Nível 2
+    - Nível 3
+      - Nível 4
+        - Nível 5
+
+
+
 ### 6.1 Identificação e Autenticação
 #### 6.1.1. Controle de acesso baseados em papéis
 As permissões de acesso às funcionalidades do sistema serão distribuídas seguindo a metodologia RBAC (Role-based access control) com os seguintes tipos de papéis:
-* Público
-** Acesso ao público externo que não depende de autenticação;
-* Administrador
-** Administradores de negócio
-*** Membros da Confetraf e\ou de entidade autorizada pela Confetraf que poderão ter acesso administrador e moderador dentro das funcionalidades. Não terão acesso a funcionalidades que dizem respeito à configuração ou tarefas técnicas de TI;
-** Administradores TI
+- Público
+  - Acesso ao público externo que não depende de autenticação;
+- Administrador
+    - Administradores de negócio
+      - Membros da Confetraf e\ou de entidade autorizada pela Confetraf que poderão ter acesso administrador e moderador dentro das funcionalidades. Não terão acesso a funcionalidades que dizem respeito à configuração ou tarefas técnicas de TI;
+    - Administradores TI
 *** Membros da Confetraf e\ou funcionários de empresas terceirizadas ou prestadoras de serviço com acesso à funcionalidades que dizem respeito à configuração ou tarefas técnicas de TI;
-** Administradores cooperativa
+    - Administradores cooperativa
 *** Membros diretores ou similares de cooperativa autorizada pela Confetraf que poderão ter acesso administrador e moderador dentro das funcionalidades, restritos a membros e assuntos da cooperativa;
-** Cooperados
-*** Membros de cooperativa autorizada pela Confetraf que não tenham perfil de direção;
+- Usuários não administradores
+  - Cooperados
+    - Membros de cooperativa autorizada pela Confetraf que não tenham perfil de direção;
 ### 6.2 Controle de acesso
 
 ### 6.3 Integridade de dados
