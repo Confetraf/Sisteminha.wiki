@@ -1,42 +1,28 @@
 # Especificação Suplementar
 
-1. Nível 1
-   1. Nível 2
-      1. Nível 3
-         1. Nível 4
-            1. Nível 5
-               1. Nível 6
-               2. Outro item no nível 6
-            2. Outro item no nível 5
-         2. Outro item no nível 4
-      2. Outro item no nível 3
-   2. Outro item no nível 2
-2. Outro item no nível 1
-
-
-1. Introdução
-   1. Finalidade
+# 1.  Introdução
+##   1.1. Finalidade
 O objetivo deste documento é capturar e organizar todos os requisitos não-funcionais, que envolvem o projeto. Os requisitos não-funcionais capturam os requisitos de sistema que não são obtidos na especificação de casos de uso.
 
-   2. Referências
-      1. [Glossário](glossario)
+##   2. Referências
+      2.1. [Glossário](glossario)
 
-## 2. Usabilidade
-
-
-### 2.1 Apreensibilidade
+# 2. Usabilidade
 
 
-### 2.2 Operacionalidade
+##   2.1. Apreensibilidade
 
 
-## 2.3 Inteligibilidade
+##   2.2. Operacionalidade
+
+
+##   2.3. Inteligibilidade
 
 
 ## 2.4 Fatores Humanos Estéticos 
 
 
-## 3. Confiabilidade 
+3. Confiabilidade 
 
 
 ### 3.1 Maturidade
@@ -54,7 +40,7 @@ O objetivo deste documento é capturar e organizar todos os requisitos
 
 ### 3.7 Disponibilidade (Janela de Negócio)
 
-## 4. Desempenho
+4. Desempenho
 
 ### 4.1 Tempo de Resposta
 
@@ -142,3 +128,18 @@ As permissões de acesso às funcionalidades do sistema serão distribuídas seg
 ### 10.4 Interfaces de Comunicação
 
 # Anexos
+
+
+
+1. Nível 1
+   1. Nível 2
+      1. Nível 3
+         1. Nível 4
+            1. Nível 5
+               1. Nível 6
+               2. Outro item no nível 6
+            2. Outro item no nível 5
+         2. Outro item no nível 4
+      2. Outro item no nível 3
+   2. Outro item no nível 2
+2. Outro item no nível 1
