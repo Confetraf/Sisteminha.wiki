@@ -11,30 +11,30 @@ O objetivo deste documento é capturar e organizar todos os requisitos
 ##   2.3. Inteligibilidade
 ##   2.4 Fatores Humanos Estéticos 
 # 3. Confiabilidade 
-### 3.1 Maturidade
-### 3.2 Tolerância a Falhas
-### 3.3 Recuperabilidade
-### 3.4 Políticas de Backup
-### 3.5 Políticas de Expurgo
-### 3.6 Monitoração e Gerenciamento 
-### 3.7 Disponibilidade (Janela de Negócio)
+##   3.1 Maturidade
+##   3.2 Tolerância a Falhas
+##   3.3 Recuperabilidade
+##   3.4 Políticas de Backup
+##   3.5 Políticas de Expurgo
+##   3.6 Monitoração e Gerenciamento 
+##   3.7 Disponibilidade (Janela de Negócio)
 # 4. Desempenho
-### 4.1 Tempo de Resposta
-### 4.2 Eficiência
-### 4.3 Capacidade
+##   4.1 Tempo de Resposta
+##   4.2 Eficiência
+##   4.3 Capacidade
 # 5. Suportabilidade
-### 5.1 Testabilidade
-### 5.2 Manutenibilidade
-### 5.3 Extensibilidade
-### 5.4 Adaptabilidade
-### 5.5 Compatibilidade
-### 5.6 Configurabilidade
-### 5.7 Instabilidade
-### 5.8 Localizabilidade
-### 5.9 Padrão de Codificação
+##   5.1 Testabilidade
+##   5.2 Manutenibilidade
+##   5.3 Extensibilidade
+##   5.4 Adaptabilidade
+##   5.5 Compatibilidade
+##   5.6 Configurabilidade
+##   5.7 Instabilidade
+##   5.8 Localizabilidade
+##   5.9 Padrão de Codificação
 # 6. Segurança
-### 6.1 Identificação e Autenticação
-#### 6.1.1. Controle de acesso baseados em papéis
+##   6.1 Identificação e Autenticação
+###      6.1.1 Controle de acesso baseados em papéis
 As permissões de acesso às funcionalidades do sistema serão distribuídas seguindo a metodologia RBAC (Role-based access control) com os seguintes tipos de papéis:
 - Público
   - Acesso ao público externo que não depende de autenticação;
