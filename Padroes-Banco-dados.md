@@ -1,0 +1,19 @@
+## Tabela de Acrônimos e Convenções de Nomenclatura (Banco de Dados)
+
+O objetivo desta tabela é padronizar prefixos, sufixos e abreviações para facilitar a leitura e manutenção dos schemas, tabelas e colunas do banco de dados.
+
+| Tipo de Elemento | Padrão (Prefixos/Sufixos) | Exemplo de Uso | Significado | Observações |
+| :--- | :--- | :--- | :--- | :--- |
+| **Prefixo (Tabela)** | `TB_` | `TB_USUARIO` | Identifica uma tabela principal. | Uso opcional, mas recomendado para distinguir de views ou procedures. |
+| **Sufixo (Tabela)** | `_HIST` | `TB_PEDIDO_HIST` | Tabela que armazena o histórico ou o log de alterações do registro principal. | |
+| **Sufixo (Tabela)** | `_TEMP` | `TB_DADOS_TEMP` | Tabela temporária, usada para processamento intermediário ou carga. | |
+| **Sufixo (Coluna)** | `_ID` | `ID_USUARIO` | Chave Primária (Primary Key - PK) da tabela. | (Usar `ID_` como prefixo ou `_ID` como sufixo, conforme a convenção da equipe). |
+| **Sufixo (Coluna)** | `_FK` | `CLIENTE_ID_FK` | Chave Estrangeira (Foreign Key - FK), que referencia a PK de outra tabela. | Uso opcional, mas útil para identificar referências imediatamente. |
+| **Sufixo (Coluna)** | `_DT` | `DATA_CRIACAO_DT` | Coluna que armazena um valor de Data e Hora (`DATETIME` ou `TIMESTAMP`). | |
+| **Sufixo (Coluna)** | `_VL` | `VALOR_TOTAL_VL` | Coluna que armazena um valor numérico monetário ou com alta precisão decimal. | |
+| **Acrônimo** | `CPF` | `NUMERO_CPF` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
+| **Acrônimo** | `RG` | `NUMERO_RG` | Registro Geral. | |
+| **Acrônimo** | `SEQ` | `SEQ_PEDIDO` | Sequencial. | Usado geralmente em colunas de ordenação ou incremento. |
+| **Acrônimo** | `STS` | `STATUS_STS` | Status (Condição). | |
+| **Acrônimo** | `DESCR` | `DESCR_PRODUTO` | Descrição. | Abreviar apenas quando necessário devido a limites de caracteres ou por alta repetição. |
+| **Padrão Geral** | **CASE** | `SNAKE_CASE` (Ex: `NOME_CLIENTE`) | Todas as letras em maiúsculas, com palavras separadas por *underscore* (`_`). | **Recomendação:** Usar `SNAKE_CASE` para garantir compatibilidade entre diferentes SGBDs. |
