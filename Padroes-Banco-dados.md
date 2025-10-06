@@ -24,6 +24,7 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **Acrônimo** | `cpf` | `pes_fis_cpf` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
 | **Acrônimo** | `rg` | `pes_fis_rg` | Registro Geral. | |
 | **Prefixo Acrônimo Pessoas** | `pes` | `pes_nom` | relacionado à pessoas físicas e jurídicas | Usar nas tabelas do Package Pessoas |
+| **Prefixo Acrônimo IBGE** | `ibg` | `ibg_mun_nom` | relacionado as tabelas oriúndas do IBGE de UF, Municípios, Bairros, distritos e logradouros | Usar nas tabelas do Package IBGE|
 | **Acrônimo** | `nom` | `pod_nom` | nome da pessoa ou do obejto |  |
 | **Acrônimo** | `sts` | `ped_sts` | Status (Situação). | Usar para campos que são enumerações que representam uma máquina de estado |
 | **Acrônimo** | `descr` | `pod_descr` | Descrição. | |
