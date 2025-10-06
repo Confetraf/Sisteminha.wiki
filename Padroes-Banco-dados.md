@@ -1,4 +1,4 @@
-## Tabela de Acrônimos e Convenções de Nomenclatura (Banco de Dados)
+## Convenções de Nomenclatura (Banco de Dados)
 
 O objetivo desta tabela é padronizar prefixos, sufixos e abreviações para facilitar a leitura e manutenção dos schemas, tabelas e colunas do banco de dados. Todos os nomes de elementos do banco de dados deverão ser com letras minúsculas.
 
@@ -18,3 +18,7 @@ O objetivo desta tabela é padronizar prefixos, sufixos e abreviações para fac
 | **Acrônimo** | `STS` | `STATUS_STS` | Status (Condição). | |
 | **Acrônimo** | `DESCR` | `DESCR_PRODUTO` | Descrição. | Abreviar apenas quando necessário devido a limites de caracteres ou por alta repetição. |
 | **Padrão Geral** | **CASE** | `SNAKE_CASE` (Ex: `NOME_CLIENTE`) | Todas as letras em maiúsculas, com palavras separadas por *underscore* (`_`). | **Recomendação:** Usar `SNAKE_CASE` para garantir compatibilidade entre diferentes SGBDs. |
+
+## Tabela de Acrônimos
+
+O objetivo desta tabela é padronizar as abreviações para compor os nomes das tabelas e colunas do banco de dados. Todos os nomes de elementos do banco de dados deverão ser com letras minúsculas.
