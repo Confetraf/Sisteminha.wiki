@@ -8,11 +8,11 @@ O objetivo desta tabela é padronizar prefixos, sufixos e abreviações para fac
 | **Sufixo (Tabela)** | `_hist` | `tb_ped_hist` | Tabela que armazena o histórico ou o log de alterações do registro principal. | |
 | **Sufixo (Tabela)** | `_temp` | `tb_ped_temp` | Tabela temporária, usada para processamento intermediário ou carga. | |
 | **Sufixo (Coluna)** | `_id` | `usu_id` | Chave Primária (Primary Key - PK) da tabela. |  |
-| **Sufixo (Coluna)** | `_FK` | `CLIENTE_ID_FK` | Chave Estrangeira (Foreign Key - FK), que referencia a PK de outra tabela. | Uso opcional, mas útil para identificar referências imediatamente. |
-| **Sufixo (Coluna)** | `_DT` | `DATA_CRIACAO_DT` | Coluna que armazena um valor de Data e Hora (`DATETIME` ou `TIMESTAMP`). | |
-| **Sufixo (Coluna)** | `_VL` | `VALOR_TOTAL_VL` | Coluna que armazena um valor numérico monetário ou com alta precisão decimal. | |
+| **Nome de campo** | `created_at` | `created_at` | dia em que o registro foi criado | obrigatório em todas as tabelas |
+| **Nome de campo** | `updated_at` | `updated_at` | dia em que o registro foi alterado pela última vez| obrigatório em todas as tabelas |
+| **Sufixo (Coluna)** | `_dt` | `pes_nasc_dt` | Coluna que armazena um valor de Data e Hora (`DATETIME` ou `TIMESTAMP`). | |
+| **Sufixo (Coluna)** | `_vl` | `VALOR_TOTAL_VL` | Coluna que armazena um valor numérico monetário ou com alta precisão decimal. | |
 |**Prefixo (Sequence)** | `seq` | `seq_pes` | Sequencial. | Usado geralmente em colunas de ordenação ou incremento. |
-**Recomendação:** Usar `SNAKE_CASE` para garantir compatibilidade entre diferentes SGBDs. |
 
 ## Tabela de Acrônimos
 
