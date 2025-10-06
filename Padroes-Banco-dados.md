@@ -1,11 +1,11 @@
 ## Tabela de Acrônimos e Convenções de Nomenclatura (Banco de Dados)
 
-O objetivo desta tabela é padronizar prefixos, sufixos e abreviações para facilitar a leitura e manutenção dos schemas, tabelas e colunas do banco de dados.
+O objetivo desta tabela é padronizar prefixos, sufixos e abreviações para facilitar a leitura e manutenção dos schemas, tabelas e colunas do banco de dados. Todos os nomes de elementos do banco de dados deverão ser com letras minúsculas.
 
 | Tipo de Elemento | Padrão (Prefixos/Sufixos) | Exemplo de Uso | Significado | Observações |
 | :--- | :--- | :--- | :--- | :--- |
-| **Prefixo (Tabela)** | `TB_` | `TB_USUARIO` | Identifica uma tabela principal. | Uso opcional, mas recomendado para distinguir de views ou procedures. |
-| **Sufixo (Tabela)** | `_HIST` | `TB_PEDIDO_HIST` | Tabela que armazena o histórico ou o log de alterações do registro principal. | |
+| **Prefixo (Tabela)** | `tb_` | `tb_pes_usu` | Nome de tabelas | Obrigatório |
+| **Sufixo (Tabela)** | `_hist` | `TB_PEDIDO_HIST` | Tabela que armazena o histórico ou o log de alterações do registro principal. | |
 | **Sufixo (Tabela)** | `_TEMP` | `TB_DADOS_TEMP` | Tabela temporária, usada para processamento intermediário ou carga. | |
 | **Sufixo (Coluna)** | `_ID` | `ID_USUARIO` | Chave Primária (Primary Key - PK) da tabela. | (Usar `ID_` como prefixo ou `_ID` como sufixo, conforme a convenção da equipe). |
 | **Sufixo (Coluna)** | `_FK` | `CLIENTE_ID_FK` | Chave Estrangeira (Foreign Key - FK), que referencia a PK de outra tabela. | Uso opcional, mas útil para identificar referências imediatamente. |
