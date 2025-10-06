@@ -21,9 +21,8 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | Tipo de Acrônimo | Sigla | Exemplo de Uso | Significado | Observações |
 | :--- | :--- | :--- | :--- | :--- |
 | **Acrônimo** | `fis` | `pes_fis_nom` | Pessoa Física. | Substituir nas tabelas concretas  pelo acrônimo específico. Exemplo: Matrícula funcionário => pes_fun_matr |
-| **Acrônimo** | `CPF` | `NUMERO_CPF` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
-| **Acrônimo** | `RG` | `NUMERO_RG` | Registro Geral. | |
+| **Acrônimo** | `cpf` | `pes_fis_cpf` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
+| **Acrônimo** | `RG` | `pes_fis_rg` | Registro Geral. | |
 | **Prefixo Acrônimo Pessoas** | `pes` | `pes_nom` | relacionado à pessoas físicas e jurídicas | Usar nas tabelas do Package Pessoas |
-| **Acrônimo** | `STS` | `STATUS_STS` | Status (Condição). | |
-| **Acrônimo** | `DESCR` | `DESCR_PRODUTO` | Descrição. | Abreviar apenas quando necessário devido a limites de caracteres ou por alta repetição. |
-| **Padrão Geral** | **CASE** | `SNAKE_CASE` (Ex: `NOME_CLIENTE`) | Todas as letras em maiúsculas, com palavras separadas por *underscore* (`_`). | 
+| **Acrônimo** | `sts` | `ped_sts` | Status (Situação). | Usar para campos que são enumerações que representam uma máquina de estado |
+| **Acrônimo** | `descr` | `pod_descr` | Descrição. | |
