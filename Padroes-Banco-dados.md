@@ -20,6 +20,7 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 
 | Tipo de Acrônimo | Sigla | Exemplo de Uso | Significado | Observações |
 | :--- | :--- | :--- | :--- | :--- |
+| **Acrônimo** | `fis` | `pes_fis_nom` | Pessoa Física. | Substituir nas tabelas concretas  pelo acrônimo específico. Exemplo: Matrícula funcionário => pes_fun_matr |
 | **Acrônimo** | `CPF` | `NUMERO_CPF` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
 | **Acrônimo** | `RG` | `NUMERO_RG` | Registro Geral. | |
 | **Prefixo Acrônimo Pessoas** | `pes` | `pes_nom` | relacionado à pessoas físicas e jurídicas | Usar nas tabelas do Package Pessoas |
