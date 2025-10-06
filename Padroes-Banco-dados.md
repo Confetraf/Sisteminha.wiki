@@ -5,9 +5,9 @@ O objetivo desta tabela é padronizar prefixos, sufixos e abreviações para fac
 | Tipo de Elemento | Padrão (Prefixos/Sufixos) | Exemplo de Uso | Significado | Observações |
 | :--- | :--- | :--- | :--- | :--- |
 | **Prefixo (Tabela)** | `tb_` | `tb_pes_usu` | Nome de tabelas | Obrigatório |
-| **Sufixo (Tabela)** | `_hist` | `TB_PEDIDO_HIST` | Tabela que armazena o histórico ou o log de alterações do registro principal. | |
-| **Sufixo (Tabela)** | `_TEMP` | `TB_DADOS_TEMP` | Tabela temporária, usada para processamento intermediário ou carga. | |
-| **Sufixo (Coluna)** | `_ID` | `ID_USUARIO` | Chave Primária (Primary Key - PK) da tabela. | (Usar `ID_` como prefixo ou `_ID` como sufixo, conforme a convenção da equipe). |
+| **Sufixo (Tabela)** | `_hist` | `tb_ped_hist` | Tabela que armazena o histórico ou o log de alterações do registro principal. | |
+| **Sufixo (Tabela)** | `_temp` | `tb_ped_temp` | Tabela temporária, usada para processamento intermediário ou carga. | |
+| **Sufixo (Coluna)** | `_id` | `usu_id` | Chave Primária (Primary Key - PK) da tabela. |  |
 | **Sufixo (Coluna)** | `_FK` | `CLIENTE_ID_FK` | Chave Estrangeira (Foreign Key - FK), que referencia a PK de outra tabela. | Uso opcional, mas útil para identificar referências imediatamente. |
 | **Sufixo (Coluna)** | `_DT` | `DATA_CRIACAO_DT` | Coluna que armazena um valor de Data e Hora (`DATETIME` ou `TIMESTAMP`). | |
 | **Sufixo (Coluna)** | `_VL` | `VALOR_TOTAL_VL` | Coluna que armazena um valor numérico monetário ou com alta precisão decimal. | |
