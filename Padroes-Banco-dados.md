@@ -28,5 +28,6 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **Prefixo Acrônimo Usuário** | `usu` | `tb_usu_usr` | relacionado as tabelas relativo a usuários e roles | Usar nas tabelas do Package Usuario|
 | **Acrônimo** | `mes` | `mes_nom` | Mesoregião (IBGE) | Usar nas tabelas do Package IBGE|
 | **Acrônimo** | `nom` | `usu_nom` | nome da pessoa ou do obejto |  |
+| **Acrônimo** | `num` | `dcm_num` | string número - aplicado a documentos ou similares |  |
 | **Acrônimo** | `sts` | `ped_sts` | Status (Situação). | Usar para campos que são enumerações que representam uma máquina de estado |
 | **Acrônimo** | `descr` | `pod_descr` | Descrição. | Usar em campos que fazem uma descrição longa sobre um registro. Geralmente um campo alfa blob |
