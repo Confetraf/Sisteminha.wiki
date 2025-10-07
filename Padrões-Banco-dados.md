@@ -18,51 +18,50 @@ O objetivo desta tabela é padronizar prefixos, sufixos e abreviações para fac
 
 O objetivo desta tabela é padronizar as abreviações para compor os nomes das tabelas e colunas do banco de dados. Todos os nomes de elementos do banco de dados deverão ser com letras minúsculas.
 
-| Tipo de Acrônimo | **Sigla** | Exemplo de Uso | Significado | Observações |
+| **Sigla** | Tipo |  Exemplo de Uso | Significado | Observações |
 | :--- | :--- | :--- | :--- | :--- |
 | **A** | | | | |
 | **B** | | | | |
-| Acrônimo | `bai_dis` | `bai_dis_nom` | bairro ou distrito | |
+| `bai_dis` | Acrônimo | `bai_dis_nom` | bairro ou distrito | |
 | **C** | | | | |
-| Acrônimo | `cat` | `cat_nom` | Categoria (Blog) | |
-| Acrônimo | `comp` | `mun_cod_comp` | Completo: que o atributo não é resumido ou abreviado | |
-| Acrônimo | `cpf` | `pes_fis_cpf` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
-| Acrônimo | `dcm` | `dcm_tipo_sts` | documento (campo) | não confundir com o prefixo doc para o pacote documento |
+| `cat` | Acrônimo | Acrônimo | `cat_nom` | Categoria (Blog) | |
+| `comp`| Acrônimo | `mun_cod_comp` | Completo: que o atributo não é resumido ou abreviado | |
+| `cpf` | Acrônimo | `pes_fis_cpf` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
+| `dcm` | Acrônimo | `dcm_tipo_sts` | documento (campo) | não confundir com o prefixo doc para o pacote documento |
 | **D** | | | | |
-| Acrônimo | `descr` | `pod_descr` | Descrição. | Usar em campos que fazem uma descrição longa sobre um registro. Geralmente um campo alfa blob |
+| `descr` | Acrônimo | `pod_descr` | Descrição. | Usar em campos que fazem uma descrição longa sobre um registro. Geralmente um campo alfa blob |
 | **E** | | | | |
 | **F** | | | | |
-| Acrônimo | `fis` | `pes_fis_nom` | Pessoa Física. | Substituir nas tabelas concretas pelo acrônimo específico. Exemplo: Matrícula funcionário => fun_matr |
+| `fis` | Acrônimo | `pes_fis_nom` | Pessoa Física. | Substituir nas tabelas concretas pelo acrônimo específico. Exemplo: Matrícula funcionário => fun_matr |
 | **G** | | | | |
 | **H** | | | | |
 | **I** | | | | |
 | **J** | | | | |
 | **K** | | | | |
 | **L** | | | | |
-| Acrônimo | `logr` | `loge_nom` | Logradouro | Logradouro do endereço |
+| `logr` | Acrônimo | `loge_nom` | Logradouro | Logradouro do endereço |
 | **M** | | | | |
-| Acrônimo | `mcr` | `mcr_nom` | Microregião (IBGE) | |
-| Acrônimo | `mes` | `mes_nom` | Mesoregião (IBGE) | |
+| `mcr` | Acrônimo | `mcr_nom` | Microregião (IBGE) | |
+| `mes` | Acrônimo | `mes_nom` | Mesoregião (IBGE) | |
 | **N** | | | | |
-| Acrônimo | `nom` | `usu_nom` | nome da pessoa ou do obejto | |
-| Acrônimo | `num` | `dcm_num` | string número ou identificador de documentos ou similares | |
+| `nom` | Acrônimo | `usu_nom` | nome da pessoa ou do obejto | |
+| `num` | Acrônimo | `dcm_num` | string número ou identificador de documentos ou similares | |
 | **O** | | | | |
 | **P** | | | | |
-| Acrônimo | `pbl` | `pbl_ini_dt` | Publicação (Blog) | |
+| `pbl` | Acrônimo | `pbl_ini_dt` | Publicação (Blog) | |
 | Prefixo Acrônimo Pessoas | `pes` | `tb_pes_fis` | relacionado à pessoas físicas e jurídicas | Usar nas tabelas do Package Pessoas |
 | Prefixo Acrônimo Publicação | `pub` | `tb_pub_cat` | relacionado as tabelas do blog | Usar nas tabelas do Package Publicacao |
 | **Q** | | | | |
 | **R** | | | | |
-| Acrônimo | `rg` | `pes_fis_rg` | Registro Geral. | |
-| Acrônimo | `rgi` | `rgi_nom` | Região Geográfica imediata (IBGE) | |
-| Acrônimo | `rgin` | `rgin_nom` | Região Geográfica intermediária (IBGE) | |
+| `rg` | Acrônimo | `pes_fis_rg` | Registro Geral. | |
+| `rgi` | Acrônimo | `rgi_nom` | Região Geográfica imediata (IBGE) | |
+| `rgin` | Acrônimo |  `rgin_nom` | Região Geográfica intermediária (IBGE) | |
 | **S** | | | | |
-| Acrônimo | `sts` | `ped_sts` | Status (Situação). | Usar para campos que são enumerações que representam uma máquina de estado |
-| Acrônimo | `subt` | `pbl_subt` | Subtítulo| |
+| `sts` | Acrônimo |  `ped_sts` | Status (Situação). | Usar para campos que são enumerações que representam uma máquina de estado |
+| `subt` | Acrônimo |  `pbl_subt` | Subtítulo| |
 | **T** | | | | |
-| Acrônimo | `tit` | `pbl_tit` | Título | |
+| `tit` | Acrônimo |  `pbl_tit` | Título | |
 | **U** | | | | |
-| Prefixo Acrônimo Usuário | `usu` | `tb_usu_usr` | relacionado as tabelas relativo a usuários e roles | Usar nas tabelas do Package Usuario |
 | Prefixo Acrônimo Usuário | `usu` | `tb_usu_usr` | relacionado as tabelas relativo a usuários e roles | Usar nas tabelas do Package Usuario |
 | **V** | | | | |
 | **W** | | | | |
