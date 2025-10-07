@@ -32,3 +32,4 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **Acrônimo** | `dcm` | `dcm_tipo_sts` | documento (campo)  | não confundir com o prefixo doc para o pacote documento |
 | **Acrônimo** | `sts` | `ped_sts` | Status (Situação). | Usar para campos que são enumerações que representam uma máquina de estado |
 | **Acrônimo** | `descr` | `pod_descr` | Descrição. | Usar em campos que fazem uma descrição longa sobre um registro. Geralmente um campo alfa blob |
+| **Acrônimo** | `bai_dis` | `bai_dis_nom` | bairro ou distrito |  |
