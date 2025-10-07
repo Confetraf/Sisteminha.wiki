@@ -31,6 +31,7 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **D** | | | | |
 | `descr` | Acrônimo | `pod_descr` | Descrição. | Usar em campos que fazem uma descrição longa sobre um registro. Geralmente um campo alfa blob |
 | **E** | | | | |
+| `endr` | Acrônimo | `endr_logr` | Endereço |  |
 | **F** | | | | |
 | `fis` | Acrônimo | `pes_fis_nom` | Pessoa Física. | Substituir nas tabelas concretas pelo acrônimo específico. Exemplo: Matrícula funcionário => fun_matr |
 | **G** | | | | |
