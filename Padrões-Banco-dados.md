@@ -34,6 +34,7 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 |**Acrônimo** | `rgi` | `rgi_nom` | Região Geográfica imediata (IBGE) | |
 |**Acrônimo** | `rgin` | `rgin_nom` | Região Geográfica intermediária (IBGE) | |
 | **Acrônimo** | `nom` | `usu_nom` | nome da pessoa ou do obejto |  |
+| **Acrônimo** | `logr` | `loge_nom` | Logradouro | Logradouro do endereço |
 | **Acrônimo** | `num` | `dcm_num` | string número ou identificador de documentos ou similares |  |
 | **Acrônimo** | `dcm` | `dcm_tipo_sts` | documento (campo)  | não confundir com o prefixo doc para o pacote documento |
 | **Acrônimo** | `sts` | `ped_sts` | Status (Situação). | Usar para campos que são enumerações que representam uma máquina de estado |
