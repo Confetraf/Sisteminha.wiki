@@ -20,12 +20,13 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 
 | Tipo de Acrônimo | Sigla | Exemplo de Uso | Significado | Observações |
 | :--- | :--- | :--- | :--- | :--- |
-| **Acrônimo** | `fis` | `pes_fis_nom` | Pessoa Física. | Substituir nas tabelas concretas  pelo acrônimo específico. Exemplo: Matrícula funcionário => pes_fun_matr |
+| **Acrônimo** | `fis` | `pes_fis_nom` | Pessoa Física. | Substituir nas tabelas concretas  pelo acrônimo específico. Exemplo: Matrícula funcionário => fun_matr |
 | **Acrônimo** | `cpf` | `pes_fis_cpf` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
 | **Acrônimo** | `rg` | `pes_fis_rg` | Registro Geral. | |
-| **Prefixo Acrônimo Pessoas** | `pes` | `pes_nom` | relacionado à pessoas físicas e jurídicas | Usar nas tabelas do Package Pessoas |
-| **Prefixo Acrônimo IBGE** | `ibg` | `ibg_mun_nom` | relacionado as tabelas oriúndas do IBGE de UF, Municípios, Bairros, distritos e logradouros | Usar nas tabelas do Package IBGE|
-| **Acrônimo IBGE** | `mes` | `ibg_mes_nom` | Mesoregião (IBGE) | Usar nas tabelas do Package IBGE|
-| **Acrônimo** | `nom` | `pod_nom` | nome da pessoa ou do obejto |  |
+| **Prefixo Acrônimo Pessoas** | `pes` | `tb_pes_fis` | relacionado à pessoas físicas e jurídicas | Usar nas tabelas do Package Pessoas |
+| **Prefixo Acrônimo IBGE** | `ibg` | `tb_ibg_mun` | relacionado as tabelas oriúndas do IBGE de UF, Municípios, Bairros, distritos e logradouros | Usar nas tabelas do Package IBGE|
+| **Prefixo Acrônimo Usuário** | `usu` | `tb_usu_usr` | relacionado as tabelas relativo a usuários e roles | Usar nas tabelas do Package Usuario|
+| **Acrônimo** | `mes` | `mes_nom` | Mesoregião (IBGE) | Usar nas tabelas do Package IBGE|
+| **Acrônimo** | `nom` | `usu_nom` | nome da pessoa ou do obejto |  |
 | **Acrônimo** | `sts` | `ped_sts` | Status (Situação). | Usar para campos que são enumerações que representam uma máquina de estado |
-| **Acrônimo** | `descr` | `pod_descr` | Descrição. | |
+| **Acrônimo** | `descr` | `pod_descr` | Descrição. | Usar em campos que fazem uma descrição longa sobre um registro. Geralmente um campo alfa blob |
