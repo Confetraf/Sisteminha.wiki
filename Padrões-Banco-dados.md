@@ -39,4 +39,6 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **Acrônimo** | `sts` | `ped_sts` | Status (Situação). | Usar para campos que são enumerações que representam uma máquina de estado |
 | **Acrônimo** | `descr` | `pod_descr` | Descrição. | Usar em campos que fazem uma descrição longa sobre um registro. Geralmente um campo alfa blob |
 | **Acrônimo** | `bai_dis` | `bai_dis_nom` | bairro ou distrito |  |
-| **Acrônimo** | `comp` | `mun_cod_comp` | Que o atributo não é resumido ou abreviado |  |
+| **Acrônimo** | `comp` | `mun_cod_comp` | Completo: que o atributo não é resumido ou abreviado |  |
+| **Acrônimo** | `tit` | `pbl_tit` | Título | |
+| **Acrônimo** | `subt` | `pbl_subt` | Subtítulo| |
