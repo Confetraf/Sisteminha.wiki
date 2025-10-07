@@ -49,8 +49,8 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **O** | | | | |
 | **P** | | | | |
 | `pbl` | Acrônimo | `pbl_ini_dt` | Publicação (Blog) | |
-| Prefixo Acrônimo Pessoas | `pes` | `tb_pes_fis` | relacionado à pessoas físicas e jurídicas | Usar nas tabelas do Package Pessoas |
-| Prefixo Acrônimo Publicação | `pub` | `tb_pub_cat` | relacionado as tabelas do blog | Usar nas tabelas do Package Publicacao |
+| `pes` | Prefixo Acrônimo Pessoas |  `tb_pes_fis` | relacionado à pessoas físicas e jurídicas | Usar nas tabelas do Package Pessoas |
+| `pub` | Prefixo Acrônimo Publicação |  `tb_pub_cat` | relacionado as tabelas do blog | Usar nas tabelas do Package Publicacao |
 | **Q** | | | | |
 | **R** | | | | |
 | `rg` | Acrônimo | `pes_fis_rg` | Registro Geral. | |
@@ -62,7 +62,7 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **T** | | | | |
 | `tit` | Acrônimo |  `pbl_tit` | Título | |
 | **U** | | | | |
-| Prefixo Acrônimo Usuário | `usu` | `tb_usu_usr` | relacionado as tabelas relativo a usuários e roles | Usar nas tabelas do Package Usuario |
+| `usu` | Prefixo Acrônimo Usuário |  `tb_usu_usr` | relacionado as tabelas relativo a usuários e roles | Usar nas tabelas do Package Usuario |
 | **V** | | | | |
 | **W** | | | | |
 | **X** | | | | |
