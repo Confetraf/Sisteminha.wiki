@@ -24,8 +24,11 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **Acrônimo** | `cpf` | `pes_fis_cpf` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
 | **Acrônimo** | `rg` | `pes_fis_rg` | Registro Geral. | |
 | **Prefixo Acrônimo Pessoas** | `pes` | `tb_pes_fis` | relacionado à pessoas físicas e jurídicas | Usar nas tabelas do Package Pessoas |
-| **Prefixo Acrônimo IBGE** | `ibg` | `tb_ibg_mun` | relacionado as tabelas oriúndas do IBGE de UF, Municípios, Bairros, distritos e logradouros | Usar nas tabelas do Package IBGE|
+| **Prefixo Acrônimo Publicação** | `pub` | `tb_pub_cat` | relacionado as tabelas do blog | Usar nas tabelas do Package Publicacao|
 | **Prefixo Acrônimo Usuário** | `usu` | `tb_usu_usr` | relacionado as tabelas relativo a usuários e roles | Usar nas tabelas do Package Usuario|
+| **Prefixo Acrônimo Usuário** | `usu` | `tb_usu_usr` | relacionado as tabelas relativo a usuários e roles | Usar nas tabelas do Package Usuario|
+| **Acrônimo** | `pbl` | `pbl_ini_dt` | Publicação (Blog) | |
+| **Acrônimo** | `cat` | `cat_nom` | Categoria (Blog) | |
 | **Acrônimo** | `mes` | `mes_nom` | Mesoregião (IBGE) | |
 |**Acrônimo** | `mcr` | `mcr_nom` | Microregião (IBGE) | |
 |**Acrônimo** | `rgi` | `rgi_nom` | Região Geográfica imediata (IBGE) | |
