@@ -20,10 +20,7 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 
 | Tipo de Acrônimo | **Sigla** | Exemplo de Uso | Significado | Observações |
 | :--- | :--- | :--- | :--- | :--- |
-<tr style="background-color:#f0f0f0;">
-<td colspan="5" align="center">A</td>
-</tr>
-| **A** | | | | |
+| **A** | | | |
 | **B** | | | | |
 | Acrônimo | `bai_dis` | `bai_dis_nom` | bairro ou distrito | |
 | **C** | | | | |
