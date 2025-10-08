@@ -26,6 +26,7 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **C** | | | | |
 | `cat` | Acrônimo | Acrônimo | `cat_nom` | Categoria (Blog) | |
 | `comp`| Acrônimo | `mun_cod_comp` | Completo: que o atributo não é resumido ou abreviado | |
+| `corp`| Acrônimo | `pbl_corp` | Corpo de uma publicação no blog | |
 | `cpf` | Acrônimo | `pes_fis_cpf` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
 | **D** | | | | |
 | `dcm` | Acrônimo | `dcm_tipo_sts` | documento (campo) | não confundir com o prefixo doc para o pacote documento |
