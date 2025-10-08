@@ -12,7 +12,8 @@ O objetivo desta tabela é padronizar prefixos, sufixos e abreviações para fac
 | **Nome de campo** | `updated_at` | `updated_at` | dia em que o registro foi alterado pela última vez| obrigatório em todas as tabelas |
 | **Sufixo (Coluna)** | `_dt` | `pes_nasc_dt` | Coluna que armazena um valor de Data e Hora (`DATETIME` ou `TIMESTAMP`). | |
 | **Sufixo (Coluna)** | `_vl` | `VALOR_TOTAL_VL` | Coluna que armazena um valor numérico monetário ou com alta precisão decimal. | |
-|**Prefixo (Sequence)** | `seq` | `seq_pes` | Sequencial. | Usado geralmente em colunas de ordenação ou incremento. |
+|**Sufixo (Sequence)** | `_seq` | `seq_pes` | Sequencial. | Usado geralmente em colunas de ordenação ou incremento. |
+|**Prefixo (Unique Key)** | `unq_` | `unq_nom` | Chave única | Compor com os acrônimos dos campos que fazem parte da chave única. |
 
 ## Tabela de Acrônimos
 
