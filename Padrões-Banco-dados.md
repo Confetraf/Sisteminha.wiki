@@ -27,8 +27,8 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | `cat` | Acrônimo | Acrônimo | `cat_nom` | Categoria (Blog) | |
 | `comp`| Acrônimo | `mun_cod_comp` | Completo: que o atributo não é resumido ou abreviado | |
 | `cpf` | Acrônimo | `pes_fis_cpf` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
-| `dcm` | Acrônimo | `dcm_tipo_sts` | documento (campo) | não confundir com o prefixo doc para o pacote documento |
 | **D** | | | | |
+| `dcm` | Acrônimo | `dcm_tipo_sts` | documento (campo) | não confundir com o prefixo doc para o pacote documento |
 | `descr` | Acrônimo | `pod_descr` | Descrição. | Usar em campos que fazem uma descrição longa sobre um registro. Geralmente um campo alfa blob |
 | **E** | | | | |
 | `endr` | Acrônimo | `endr_logr` | Endereço |  |
