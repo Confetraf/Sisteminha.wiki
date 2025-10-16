@@ -46,6 +46,7 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **M** | | | | |
 | `mcr` | Acrônimo | `mcr_nom` | Microregião (IBGE) | |
 | `mes` | Acrônimo | `mes_nom` | Mesoregião (IBGE) | |
+| `mtz` | Acrônimo | `pes_mtz_id` | Matriz (Pessoa Jurídica) | |
 | **N** | | | | |
 | `nom` | Acrônimo | `usu_nom` | nome da pessoa ou do obejto | |
 | `num` | Acrônimo | `dcm_num` | string número ou identificador de documentos ou similares | |
