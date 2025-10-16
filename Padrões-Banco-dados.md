@@ -51,6 +51,7 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | `mtz` | Acrônimo | `pes_mtz_id` | Matriz (Pessoa Jurídica) | |
 | **N** | | | | |
 | `nom` | Acrônimo | `usu_nom` | nome da pessoa ou do obejto | |
+| `nom_fant` | Acrônimo | `pes_jur_nom_fant` | Título do Estabelecimento(nome de fantasia) | Cadastro Nacional da Pessoa Jurídica (Receita Federal) |
 | `num` | Acrônimo | `dcm_num` | string número ou identificador de documentos ou similares | |
 | **O** | | | | |
 | **P** | | | | |
