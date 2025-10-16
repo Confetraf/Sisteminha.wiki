@@ -25,7 +25,9 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | **B** | | | | |
 | `bai_dis` | Acrônimo | `bai_dis_nom` | bairro ou distrito | |
 | **C** | | | | |
-| `cat` | Acrônimo | Acrônimo | `cat_nom` | Categoria (Blog) | |
+| `cat` | Acrônimo | `cat_nom` | Categoria (Blog) | |
+| `coo` | Acrônimo | `pes_jur_coo_id` | Cooperativa | |
+| `coop` | Acrônimo | `coop_produtor` | Cooperado | |
 | `comp`| Acrônimo | `mun_cod_comp` | Completo: que o atributo não é resumido ou abreviado | |
 | `corp`| Acrônimo | `pbl_corp` | Corpo de uma publicação no blog | |
 | `cpf` | Acrônimo | `pes_fis_cpf` | Cadastro de Pessoa Física. | Usar sempre em letras maiúsculas para documentos. |
