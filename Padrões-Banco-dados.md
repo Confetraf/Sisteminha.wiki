@@ -26,6 +26,7 @@ O objetivo desta tabela é padronizar as abreviações para compor os nomes das 
 | `bai_dis` | Acrônimo | `bai_dis_nom` | bairro ou distrito | |
 | **C** | | | | |
 | `cat` | Acrônimo | `cat_nom` | Categoria (Blog) | |
+| `cnae` | Acrônimo | `tb_pes_cnae` | CNAE(Receita federal) |Cadastro Nacional de Atividades Econômicas. Utilizado para caracterizar as atividades principais e secundárias de uma pessoa jurídica. |
 | `coo` | Acrônimo | `pes_jur_coo_id` | Cooperativa | |
 | `coop` | Acrônimo | `coop_produtor` | Cooperado | |
 | `comp`| Acrônimo | `mun_cod_comp` | Completo: que o atributo não é resumido ou abreviado | |
